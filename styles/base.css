@@ -1,0 +1,15 @@
+.slidev-layout {
+    h1 {
+      margin-bottom: 2rem;
+    }
+
+    h1 + p {
+      opacity: 1;
+    }
+
+    font-size: 1.2rem;
+
+    .stub h1 {
+      font-size: 5rem;
+    }
+  }
